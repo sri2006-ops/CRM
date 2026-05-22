@@ -1,0 +1,25 @@
+# Environment variables
+.env
+backend/.env
+
+# Node modules
+node_modules/
+
+# Python cache
+__pycache__/
+
+# Virtual environment
+venv/
+
+# Mac files
+.DS_Store
+
+# Logs
+*.log
+
+# Large AI/model files
+*.bin
+*.pt
+*.pth
+*.ckpt
+

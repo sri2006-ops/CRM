@@ -1,0 +1,2 @@
+regex:GROQ_API_KEY=.*
+replacement:GROQ_API_KEY=REDACTED

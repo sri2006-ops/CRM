@@ -1,0 +1,5 @@
+backend/mongodb*.tgz filter=lfs diff=lfs merge=lfs -text
+backend/mongodb_bin/** filter=lfs diff=lfs merge=lfs -text
+backend/mongodb-bin/** filter=lfs diff=lfs merge=lfs -text
+backend/mongodb_data/** filter=lfs diff=lfs merge=lfs -text
+backend/mongodb-macos-aarch64-6.0.19/** filter=lfs diff=lfs merge=lfs -text

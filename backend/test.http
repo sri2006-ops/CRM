@@ -1,0 +1,6 @@
+POST http://localhost:5005/api/chat
+Content-Type: application/json
+
+{
+  "message": "Hello AI"
+}
